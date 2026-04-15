@@ -1,4 +1,4 @@
-#  AI Email Classifier using Ml
+#  AI Email Classifier using ML
 
 An intelligent command-line based email classification system that uses Machine Learning to automatically categorize emails and detect their urgency.
 
